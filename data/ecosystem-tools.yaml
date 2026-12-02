@@ -550,3 +550,13 @@ tools:
     license: "MIT"
     language: "Python"
     tags: ["evaluation", "benchmarking", "adversarial", "microsoft", "python"]
+
+  - name: "Weixin Codex Bridge"
+    slug: "weixin-codex-bridge"
+    description: "Connects WeChat to local Codex sessions and stores incoming messages in SQLite for recovery after a restart."
+    category: "developer-tools"
+    repo: "https://github.com/leilong611-ai/weixin-codex-bridge"
+    license: "MIT"
+    language: "TypeScript"
+    open_source: true
+    tags: ["codex", "wechat", "weixin", "local-first", "security", "developer-tools"]
