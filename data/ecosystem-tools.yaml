@@ -550,3 +550,12 @@ tools:
     license: "MIT"
     language: "Python"
     tags: ["evaluation", "benchmarking", "adversarial", "microsoft", "python"]
+
+  - name: "Lead Scorer MCP"
+    slug: "lead-scorer-mcp"
+    description: "Connect AI agents to B2B prospect scoring, LinkedIn content scheduling, and sales pipelines over OAuth."
+    category: "mcp-servers"
+    homepage: "https://lead-scorer.com/docs/mcp"
+    repo: "https://github.com/nymphar-ai/lead-scorer-plugin"
+    open_source: false
+    tags: ["mcp", "oauth", "crm", "marketing", "sales"]
