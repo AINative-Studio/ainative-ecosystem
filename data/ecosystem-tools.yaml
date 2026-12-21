@@ -550,3 +550,10 @@ tools:
     license: "MIT"
     language: "Python"
     tags: ["evaluation", "benchmarking", "adversarial", "microsoft", "python"]
+
+  - name: "Vooqi API (伍六七API)"
+    slug: "vooqi-api"
+    description: "Multi-model AI API relay offering text and image generation, with usage-based pricing and a public model catalogue."
+    category: "inference"
+    homepage: "https://vooqi.xyz/"
+    tags: ["llm", "api-gateway", "inference", "image-generation"]
